@@ -84,4 +84,5 @@ export const saleItems: SaleItem[] = [
   { title: "THE JEAN DRESS", image: "/end-of-year-sales/the-jean-dress.webp", price: 50000, piecesLeft: 1 },
   { title: "THE BLOOM SET", image: "/end-of-year-sales/the-bloom-set.webp", price: 75000, piecesLeft: 1 },
   { title: "ONYX DRESS", image: "/end-of-year-sales/onyx-dress.webp", price: 56000, piecesLeft: 1 },
+  { title: "MIRABEL DRESS", image: "/end-of-year-sales/mirabel-dress.webp", price: 65000 },
 ];
