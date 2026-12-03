@@ -64,7 +64,7 @@ export const saleItems: SaleItem[] = [
   { title: "EWA SET", image: "/end-of-year-sales/ewa-set.webp", price: 54000, piecesLeft: 1 },
   { title: "MOREMI SET", image: "/end-of-year-sales/moremi-set.webp", price: 50000, soldOut: true },
   { title: "AMANI DRESS", image: "/end-of-year-sales/amani-dress.webp", price: 50000 },
-  { title: "KUKU SET", image: "/end-of-year-sales/kuku-set.webp", price: 60000 },
+  { title: "KUKU SET", image: "/end-of-year-sales/kuku-set-v2.webp", price: 60000 },
   { title: "SHALOM SET (ADIRE)", image: "/end-of-year-sales/shalom-set.webp", price: 57500 },
   { title: "SHALOM SET (PLAIN COLOR & SUNRAY)", image: "/end-of-year-sales/shalom-set-plain.webp", price: 56500, piecesLeft: 1 },
   { title: "KEZIAH PANT SET", image: "/end-of-year-sales/keziah-pant-set.webp", price: 54500, soldOut: true },
