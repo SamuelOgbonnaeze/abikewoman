@@ -54,7 +54,7 @@ export const saleItems: SaleItem[] = [
   { title: "IFE SET", image: "/end-of-year-sales/ife-set.webp", price: 64000 },
   { title: "ADUKE PJ SET", image: "/end-of-year-sales/aduke-pj-set.webp", price: 60000, soldOut: true },
   { title: "ADUNBARIN SET", image: "/end-of-year-sales/adunbarin-set.webp", price: 61000, soldOut: true },
-  { title: "ALHERI SET", image: "/end-of-year-sales/alheri-set.webp", price: 52500, piecesLeft: 1 },
+  { title: "ALHERI SET", image: "/end-of-year-sales/alheri-set.webp", price: 52500, soldOut: true },
   { title: "ALORA DRESS", image: "/end-of-year-sales/alora-dress.webp", price: 59500 },
   { title: "ATOFARATI SET", image: "/end-of-year-sales/atofarati-set.webp", price: 57500 },
   { title: "ATOFARATI 2-COLORED SET", image: "/end-of-year-sales/atofarati-set-2-colour.webp", price: 55000, piecesLeft: 1 },
