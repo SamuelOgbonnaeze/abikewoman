@@ -34,8 +34,8 @@ const srcSetFor = (image: string) => {
     : undefined;
 };
 
-const salePrice = (price: number) =>
-  Math.round((price * (100 - saleInfo.discountPercent)) / 100);
+const salePrice = (price: number, discountPercent: number) =>
+  Math.round((price * (100 - discountPercent)) / 100);
 
 const items: CatalogueItem[] = sortedItems.map((item, index) => ({
   id: `${index}-${item.image}`,
@@ -43,7 +43,11 @@ const items: CatalogueItem[] = sortedItems.map((item, index) => ({
   media: item.image,
   srcSet: srcSetFor(item.image),
   price: item.price,
-  salePrice: salePrice(item.price),
+  discountPercent: item.discountPercent ?? saleInfo.discountPercent,
+  salePrice: salePrice(
+    item.price,
+    item.discountPercent ?? saleInfo.discountPercent
+  ),
   note: item.note,
   soldOut: !!item.soldOut,
   piecesLeft: item.piecesLeft,
