@@ -49,7 +49,7 @@ export const saleItems: SaleItem[] = [
   { title: "ADIRE VELVETY", image: "/end-of-year-sales/adire-velvety.webp", price: 60000, piecesLeft: 1 },
   { title: "ADIRE 2 IN 1", image: "/end-of-year-sales/adire-2in1-set.webp", price: 60000, soldOut: true },
   { title: "ILERIOLUWA BOUBOU", image: "/end-of-year-sales/ilerioluwa-boubou.webp", price: 42500, piecesLeft: 1 },
-  { title: "TIARAOLUWA DRESS", image: "/end-of-year-sales/tiaraoluwa-dress.webp", price: 55000, soldOut: true },
+  { title: "TIARAOLUWA DRESS", image: "/end-of-year-sales/tiaraoluwa-dress.webp", price: 55000, piecesLeft: 1 },
   { title: "OREOLUWA DRESS", image: "/end-of-year-sales/oreoluwa-dress.webp", price: 62000 },
   { title: "KEZIAH SKIRT SET", image: "/end-of-year-sales/keziah-skirt-set.webp", price: 53500 },
   { title: "AREWA SET", image: "/end-of-year-sales/arewa-set.webp", price: 55000 },
