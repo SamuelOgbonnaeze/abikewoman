@@ -15,6 +15,7 @@ export type CatalogueItem = {
   // Regular price, and the price after the sale discount.
   price: number;
   salePrice: number;
+  discountPercent: number;
   note?: string;
   soldOut: boolean;
   piecesLeft?: number;
@@ -85,8 +86,15 @@ const ItemCard = ({
         </span>
       ) : (
         <>
-          <span className="absolute left-2 top-2 bg-[#C9844A] px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.1em] text-[#2a0014] md:text-xs">
-            −{saleInfo.discountPercent}%
+          <span
+            className={cn(
+              "absolute left-2 top-2 px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.1em] md:text-xs",
+              item.discountPercent > saleInfo.discountPercent
+                ? "bg-[#B3122E] text-white"
+                : "bg-[#C9844A] text-[#2a0014]"
+            )}
+          >
+            −{item.discountPercent}%
           </span>
           {item.piecesLeft ? (
             <span className="absolute inset-x-0 bottom-0 bg-white/90 py-1.5 text-center text-[10px] font-semibold uppercase tracking-[0.2em] text-[#7a1446] md:text-xs">
