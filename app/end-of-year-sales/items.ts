@@ -7,9 +7,9 @@ export const saleInfo = {
   name: "End of the Year Sales",
   // Whole-number percentage taken off every price below, unless a piece
   // sets its own `discountPercent`.
-  discountPercent: 20,
+  discountPercent: 30,
   // Shown in the strip at the top of the page.
-  offers: ["Up to 50% off selected pieces", "20% off everything else", "Buy 4 at original price, get 1 free"],
+  offers: ["30% off all orders", "50% off selected designs", "Buy 4 at original price, get 1 free"],
   // Shown under the restock line, so the offers aren't mixed up.
   offerTerms:
     "Buy 4, get 1 free is only on original prices. It can't be combined with the sale discounts.",
