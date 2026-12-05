@@ -84,7 +84,7 @@ export const saleItems: SaleItem[] = [
   { title: "OPAL DRESS", image: "/end-of-year-sales/opal-dress.webp", price: 40000, piecesLeft: 1, discountPercent: 50 },
   { title: "BERYL DRESS", image: "/end-of-year-sales/beryl-dress.webp", price: 55000, piecesLeft: 1 },
   { title: "HADIZA SET", image: "/end-of-year-sales/hadiza-set.webp", price: 75000, piecesLeft: 1, discountPercent: 50 },
-  { title: "COLOR BLOOM DRESS", image: "/end-of-year-sales/color-bloom-dress.webp", price: 50000, piecesLeft: 1, discountPercent: 50 },
+  { title: "COLOR BLOOM DRESS", image: "/end-of-year-sales/color-bloom-dress.webp", price: 50000, discountPercent: 50, soldOut: true },
   { title: "TIRZAH PLAIN DRESS (YELLOW)", image: "/end-of-year-sales/tirzah-dress-yellow.webp", price: 62000, piecesLeft: 1, discountPercent: 50 },
   { title: "THE JEAN DRESS", image: "/end-of-year-sales/the-jean-dress.webp", price: 50000, soldOut: true },
   { title: "THE BLOOM SET", image: "/end-of-year-sales/the-bloom-set.webp", price: 75000, piecesLeft: 1, discountPercent: 50 },
