@@ -66,7 +66,7 @@ export const saleItems: SaleItem[] = [
   { title: "IYE FITTED DRESS", image: "/end-of-year-sales/iye-fitted-dress.webp", price: 56000, piecesLeft: 1 },
   { title: "DANIELLE'S DRESS SET", image: "/end-of-year-sales/danielle-dress-set.webp", price: 82500, soldOut: true },
   { title: "DANIELLE SKIRT SET", image: "/end-of-year-sales/danielle-skirt-set.webp", price: 68500, soldOut: true },
-  { title: "EWA SET", image: "/end-of-year-sales/ewa-set.webp", price: 54000, piecesLeft: 1 },
+  { title: "EWA SET", image: "/end-of-year-sales/ewa-set.webp", price: 54000, soldOut: true },
   { title: "MOREMI SET", image: "/end-of-year-sales/moremi-set.webp", price: 50000, soldOut: true },
   { title: "AMANI DRESS", image: "/end-of-year-sales/amani-dress.webp", price: 50000, soldOut: true },
   { title: "KUKU SET", image: "/end-of-year-sales/kuku-set-v2.webp", price: 60000 },
