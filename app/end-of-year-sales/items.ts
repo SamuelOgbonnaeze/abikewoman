@@ -62,7 +62,7 @@ export const saleItems: SaleItem[] = [
   { title: "ALHERI SET", image: "/end-of-year-sales/alheri-set.webp", price: 52500, soldOut: true },
   { title: "ALORA DRESS", image: "/end-of-year-sales/alora-dress.webp", price: 59500, discountPercent: 50 },
   { title: "ATOFARATI SET", image: "/end-of-year-sales/atofarati-set.webp", price: 57500 },
-  { title: "ATOFARATI 2-COLORED SET", image: "/end-of-year-sales/atofarati-set-2-colour.webp", price: 55000, piecesLeft: 1, discountPercent: 50 },
+  { title: "ATOFARATI 2-COLORED SET", image: "/end-of-year-sales/atofarati-set-2-colour.webp", price: 55000, piecesLeft: 1 },
   { title: "IYE FITTED DRESS", image: "/end-of-year-sales/iye-fitted-dress.webp", price: 56000, piecesLeft: 1 },
   { title: "DANIELLE'S DRESS SET", image: "/end-of-year-sales/danielle-dress-set.webp", price: 82500, soldOut: true },
   { title: "DANIELLE SKIRT SET", image: "/end-of-year-sales/danielle-skirt-set.webp", price: 68500, soldOut: true },
