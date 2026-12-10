@@ -77,7 +77,7 @@ export const saleItems: SaleItem[] = [
   { title: "BABARA DRESS (ADIRE)", image: "/end-of-year-sales/babara-dress-adire.webp", price: 57000, soldOut: true },
   { title: "BABARA DRESS (FLOWERED MIKADO)", image: "/end-of-year-sales/babara-dress-flowered-mikado.webp", price: 68500, discountPercent: 50 },
   { title: "IBUKUN SET", image: "/end-of-year-sales/ibukun-set.webp", price: 70000, soldOut: true },
-  { title: "AYO SET", image: "/end-of-year-sales/ayo-set.webp", price: 56000, piecesLeft: 1 },
+  { title: "AYO SET", image: "/end-of-year-sales/ayo-set.webp", price: 56000, soldOut: true },
   { title: "ISINMI DRESS", image: "/end-of-year-sales/isinmi-dress.webp", price: 45000, soldOut: true },
   { title: "ANKARA PANEL DRESS", image: "/end-of-year-sales/ankara-panel-dress.webp", price: 73000, soldOut: true },
   { title: "URBAN WRAP DRESS", image: "/end-of-year-sales/urban-wrap-dress.webp", price: 50000, soldOut: true },
@@ -87,7 +87,7 @@ export const saleItems: SaleItem[] = [
   { title: "COLOR BLOOM DRESS", image: "/end-of-year-sales/color-bloom-dress.webp", price: 50000, discountPercent: 50, soldOut: true },
   { title: "TIRZAH PLAIN DRESS (YELLOW)", image: "/end-of-year-sales/tirzah-dress-yellow.webp", price: 62000, piecesLeft: 1, discountPercent: 50 },
   { title: "THE JEAN DRESS", image: "/end-of-year-sales/the-jean-dress.webp", price: 50000, soldOut: true },
-  { title: "THE BLOOM SET", image: "/end-of-year-sales/the-bloom-set.webp", price: 75000, piecesLeft: 1, discountPercent: 50 },
+  { title: "THE BLOOM SET", image: "/end-of-year-sales/the-bloom-set.webp", price: 75000, discountPercent: 50, soldOut: true },
   { title: "ONYX DRESS", image: "/end-of-year-sales/onyx-dress.webp", price: 56000, piecesLeft: 1, discountPercent: 50 },
   { title: "MIRABEL DRESS", image: "/end-of-year-sales/mirabel-dress.webp", price: 65000, piecesLeft: 1 },
 ];
