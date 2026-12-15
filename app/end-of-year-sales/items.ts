@@ -82,7 +82,7 @@ export const saleItems: SaleItem[] = [
   { title: "ANKARA PANEL DRESS", image: "/end-of-year-sales/ankara-panel-dress.webp", price: 73000, soldOut: true },
   { title: "URBAN WRAP DRESS", image: "/end-of-year-sales/urban-wrap-dress.webp", price: 50000, soldOut: true },
   { title: "OPAL DRESS", image: "/end-of-year-sales/opal-dress.webp", price: 40000, discountPercent: 50, soldOut: true },
-  { title: "BERYL DRESS", image: "/end-of-year-sales/beryl-dress.webp", price: 55000, piecesLeft: 1 },
+  { title: "BERYL DRESS", image: "/end-of-year-sales/beryl-dress.webp", price: 55000, soldOut: true },
   { title: "HADIZA SET", image: "/end-of-year-sales/hadiza-set.webp", price: 75000, discountPercent: 50, soldOut: true },
   { title: "COLOR BLOOM DRESS", image: "/end-of-year-sales/color-bloom-dress.webp", price: 50000, discountPercent: 50, soldOut: true },
   { title: "TIRZAH PLAIN DRESS (YELLOW)", image: "/end-of-year-sales/tirzah-dress-yellow.webp", price: 62000, piecesLeft: 1, discountPercent: 50 },
